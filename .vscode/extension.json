@@ -1,0 +1,22 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "ritwickdey.liveserver",
+    "ecmel.vscode-html-css",
+    "xabikos.javascriptsnippets",
+    "christian-kohler.npm-intellisense",
+    "ms-vscode.vscode-typescript-next",
+    "ms-vscode.live-server",
+    "pkief.material-icon-theme",
+    "formulahendry.auto-rename-tag",
+    "formulahendry.auto-close-tag",
+    "aaron-bond.better-comments",
+    "streetsidesoftware.code-spell-checker",
+    "naumovs.color-highlight",
+    "oderwat.indent-rainbow",
+    "christian-kohler.path-intellisense",
+    "visualstudioexptteam.vscodeintellicode",
+    "wix.vscode-import-cost"
+  ]
+}

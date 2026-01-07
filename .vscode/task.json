@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Open in Browser",
+      "type": "shell",
+      "command": "explorer index.html",
+      "windows": {
+        "command": "explorer index.html"
+      },
+      "linux": {
+        "command": "xdg-open index.html"
+      },
+      "mac": {
+        "command": "open index.html"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Validate HTML",
+      "type": "shell",
+      "command": "npx html-validator index.html --verbose",
+      "problemMatcher": []
+    }
+  ]
+}
